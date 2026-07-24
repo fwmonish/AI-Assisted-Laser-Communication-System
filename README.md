@@ -150,7 +150,7 @@ Supported Languages:
 
 ### GUI Interface
 
-_Add image here_
+<img width="977" height="623" alt="gui interface" src="https://github.com/user-attachments/assets/94f38a4d-9c50-473b-86d2-e39361886730" />
 
 ---
 
